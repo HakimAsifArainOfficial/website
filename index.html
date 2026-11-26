@@ -48,17 +48,7 @@
       margin: 0 auto;
     }
 
-    /* =========================
-       TOP 728x90 AD
-       4px from top
-       ========================= */
-
-    .top-ad {
-      width: 100%;
-      margin-top: 4px;
-      text-align: center;
-      overflow: hidden;
-    }
+  
 
     /* =========================
        MAIN CLASSIC CONTENT
@@ -244,15 +234,6 @@
 <body>
 
   <div class="page">
-
-      <div class="classic-wrapper">
-
-
-    <!DOCTYPE html>
-    <html>
-    <head>
-      
-    </head>
     
       <script>
         var atOptions = {
@@ -270,48 +251,6 @@
   frameDoc.close();
 })();
 </script>
-
-
-      
-
-
-  adContainer.appendChild(adFrame);
-
-  var frameDoc = adFrame.contentDocument;
-
-  frameDoc.open();
-  frameDoc.write(`
-    <!DOCTYPE html>
-    <html>
-    <head>
-
-    </head>
-      
-
-  var adContainer = document.getElementById('desktopAd728');
-
-  if (!adContainer || adContainer.dataset.loaded === 'true') {
-    return;
-  }
-
-  adContainer.dataset.loaded = 'true';
-
-  var adFrame = document.createElement('iframe');
-
-
-
-  adContainer.appendChild(adFrame);
-
-  var frameDoc = adFrame.contentDocument;
-
-  frameDoc.open();
-  frameDoc.write(`
-    <!DOCTYPE html>
-    <html>
-    <head>
-      <meta name="viewport" content="width=728">
-    </head>
-
 
 
 
