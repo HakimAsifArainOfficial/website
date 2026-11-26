@@ -131,17 +131,6 @@
       font-weight: bold;
     }
 
-    /* =========================
-       CENTER 320x50 AD
-       ========================= */
-
-    .middle-ad {
-      width: 100%;
-      margin-top: 0;
-      margin-bottom: 32px;
-      text-align: center;
-      overflow: hidden;
-    }
 
     /* =========================
        ACCOUNT LINKS
@@ -235,11 +224,6 @@
         font-size: 16px;
       }
 
-      .top-ad,
-      .bottom-ad {
-        overflow-x: auto;
-      }
-
       .profile-picture {
         width: 120px;
         height: 120px;
@@ -265,25 +249,6 @@
 
 
 
-  var adContainer = document.getElementById('mobileAd320');
-
-  if (!adContainer || adContainer.dataset.loaded === 'true') {
-    return;
-  }
-
-  adContainer.dataset.loaded = 'true';
-
-  var adFrame = document.createElement('iframe');
-
-  adFrame.width = '320';
-  adFrame.height = '50';
-  adFrame.style.border = '0'
-  adFrame.setAttribute('scrolling', 'no');
-  
-
-  adContainer.appendChild(adFrame);
-
-  var frameDoc = adFrame.contentDocument;
 
   frameDoc.open();
   frameDoc.write(`
