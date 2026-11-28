@@ -164,5 +164,182 @@
 
   </div>
 
+
+<!-- GitHub Page AdBlock Detector Start -->
+<style>
+  #gh-adblock-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(15, 23, 42, 0.82);
+    backdrop-filter: blur(5px);
+    z-index: 999999;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    direction: ltr;
+    text-align: center;
+    padding: 16px;
+    box-sizing: border-box;
+  }
+
+  #gh-adblock-box {
+    background: #ffffff;
+    color: #1e293b;
+    max-width: 440px;
+    width: 100%;
+    border-radius: 14px;
+    padding: 28px 22px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+  }
+
+  .gh-adblock-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 14px;
+    background: #fef2f2;
+    border: 2px solid #ef4444;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #dc2626;
+  }
+
+  #gh-adblock-box h2 {
+    margin: 0 0 10px;
+    font-size: 21px;
+    color: #0f172a;
+  }
+
+  #gh-adblock-box p {
+    margin: 0 0 18px;
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: #475569;
+  }
+
+  .gh-adblock-tip {
+    background: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    border-radius: 10px;
+    padding: 12px;
+    margin-bottom: 20px;
+    font-size: 13.5px;
+    color: #334155;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-align: left;
+  }
+
+  .gh-adblock-badge {
+    background: #dc2626;
+    color: #ffffff;
+    min-width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+  }
+
+  #gh-adblock-btn {
+    background: #2563eb;
+    color: #ffffff;
+    border: none;
+    padding: 12px 22px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+  }
+
+  #gh-adblock-btn:hover {
+    background: #1d4ed8;
+  }
+</style>
+
+<div id="gh-adblock-overlay">
+  <div id="gh-adblock-box">
+    <div class="gh-adblock-icon" title="AdBlock Detected">
+      <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+        <line x1="9" y1="9" x2="15" y2="15"></line>
+        <line x1="15" y1="9" x2="9" y2="15"></line>
+      </svg>
+    </div>
+
+    <h2>Please Disable AdBlock First</h2>
+    <p>
+      To view the content on this website, please turn off or pause your <strong>AdBlock</strong> for this site first, then visit the page again.
+    </p>
+
+    <div class="gh-adblock-tip">
+      <span class="gh-adblock-badge" title="AdBlock Icon">🛡️</span>
+      <div>
+        Click the <strong>AdBlock / Shield icon</strong> in your browser and set it to <strong>Off / Pause</strong> for this website.
+      </div>
+    </div>
+
+    <button id="gh-adblock-btn" onclick="window.location.reload();">
+      I Have Disabled AdBlock
+    </button>
+  </div>
+</div>
+
+<div class="adsbox ad-placement ad-banner textads" id="gh-ad-bait" style="position:absolute; left:-9999px; width:1px; height:1px;">&nbsp;</div>
+
+<script>
+  (function() {
+    function showBlockNotice() {
+      var overlay = document.getElementById('gh-adblock-overlay');
+      if (overlay) {
+        overlay.style.display = 'flex';
+        document.body.style.overflow = 'hidden';
+      }
+    }
+
+    function runAdBlockCheck() {
+      var bait = document.getElementById('gh-ad-bait');
+      var blocked = false;
+
+      if (!bait ||
+          bait.offsetParent === null ||
+          bait.offsetHeight === 0 ||
+          bait.offsetWidth === 0 ||
+          window.getComputedStyle(bait).display === 'none' ||
+          window.getComputedStyle(bait).visibility === 'hidden') {
+        blocked = true;
+      }
+
+      if (blocked) {
+        showBlockNotice();
+      } else {
+        fetch('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js', {
+          method: 'HEAD',
+          mode: 'no-cors'
+        }).catch(function() {
+          showBlockNotice();
+        });
+      }
+    }
+
+    window.addEventListener('load', function() {
+      setTimeout(runAdBlockCheck, 300);
+    });
+  })();
+</script>
+<!-- GitHub Page AdBlock Detector End -->
+
+
+
+
+  
 </body>
 </html>
