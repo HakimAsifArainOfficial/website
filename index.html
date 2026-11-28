@@ -234,8 +234,20 @@
 <body>
 
 <!-- Top Center Scrollable Banner Ad Start -->
-<div style="width: 100%; display: flex; justify-content: center; align-items: center; padding: 10px 8px; box-sizing: border-box;">
-  <div style="width: 320px; max-width: 100%; height: 50px; margin: 0 auto; text-align: center;">
+<style>
+  #top-ad-wrap,
+  #top-ad-wrap * {
+    position: static !important;
+    top: auto !important;
+    bottom: auto !important;
+    left: auto !important;
+    right: auto !important;
+    transform: none !important;
+  }
+</style>
+
+<div id="top-ad-wrap" style="width: 100%; display: flex !important; justify-content: center !important; align-items: center !important; padding: 10px 8px; box-sizing: border-box;">
+  <div style="width: 320px; max-width: 100%; min-height: 50px; margin: 0 auto; text-align: center;">
     <script>
       atOptions = {
         'key' : '1defb0f3ee22d96a78e92a96b335d777',
@@ -249,6 +261,10 @@
   </div>
 </div>
 <!-- Top Center Scrollable Banner Ad End -->
+
+
+
+  
 
 
   <div class="page">
