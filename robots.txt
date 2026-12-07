@@ -2,4 +2,3 @@ User-agent: *
 Allow: /
 
 Sitemap: https://hakimasifarainofficial.github.io/website/sitemap.xml
-Sitemap: https://hakimasifarainofficial.github.io/website/sitemap-pages.xml
