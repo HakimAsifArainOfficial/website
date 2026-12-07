@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
@@ -6,7 +7,43 @@
   </url>
 
   <url>
-    <loc>https://hakimasifarainofficial.github.io/website/status-authority.html</loc>
+    <loc>https://hakimasifarainofficial.github.io/website/about.html</loc>
+  </url>
+
+  <url>
+    <loc>https://hakimasifarainofficial.github.io/website/privacy.html</loc>
+  </url>
+
+  <url>
+    <loc>https://hakimasifarainofficial.github.io/website/terms.html</loc>
+  </url>
+
+  <url>
+    <loc>https://hakimasifarainofficial.github.io/website/disclaimer.html</loc>
+  </url>
+
+  <url>
+    <loc>https://hakimasifarainofficial.github.io/website/financial.html</loc>
+  </url>
+
+  <url>
+    <loc>https://hakimasifarainofficial.github.io/website/verification.html</loc>
+  </url>
+
+  <url>
+    <loc>https://hakimasifarainofficial.github.io/website/communication.html</loc>
+  </url>
+
+  <url>
+   
+<loc>https://hakimasifarainofficial.github.io/website/status-authority.html</loc>
+
+  </url>
+
+  <url>
+   
+<loc>https://hakimasifarainofficial.github.io/website/web-developer.html</loc>
+
   </url>
 
 </urlset>
