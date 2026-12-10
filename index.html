@@ -1226,46 +1226,6 @@ which, instead of relying on conventional rote memorization or
 
 <div class="adsbox ad-placement ad-banner textads" id="gh-ad-bait" style="position:absolute; left:-9999px; width:1px; height:1px;">&nbsp;</div>
 
-<script>
-  (function() {
-    function showBlockNotice() {
-      var overlay = document.getElementById('gh-adblock-overlay');
-      if (overlay) {
-        overlay.style.display = 'flex';
-        document.body.style.overflow = 'hidden';
-      }
-    }
-
-    function runAdBlockCheck() {
-      var bait = document.getElementById('gh-ad-bait');
-      var blocked = false;
-
-      if (!bait ||
-          bait.offsetParent === null ||
-          bait.offsetHeight === 0 ||
-          bait.offsetWidth === 0 ||
-          window.getComputedStyle(bait).display === 'none' ||
-          window.getComputedStyle(bait).visibility === 'hidden') {
-        blocked = true;
-      }
-
-      if (blocked) {
-        showBlockNotice();
-      } else {
-        fetch('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js', {
-          method: 'HEAD',
-          mode: 'no-cors'
-        }).catch(function() {
-          showBlockNotice();
-        });
-      }
-    }
-
-    window.addEventListener('load', function() {
-      setTimeout(runAdBlockCheck, 300);
-    });
-  })();
-</script>
 <!-- GitHub Page AdBlock Detector End -->
 
 
