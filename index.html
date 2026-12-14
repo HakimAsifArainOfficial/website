@@ -87,10 +87,9 @@
 }
 
 <!-- 12 -->
-   
-/* Responsive Cover Photo */
+   /* Cover Photo - Default Desktop */
 .cover-photo {
-    width: calc(100vw - 20px);
+    width: 100%;
     max-width: 760px;
     height: auto;
     margin: 0 auto;
@@ -103,7 +102,7 @@
     justify-content: center;
 }
 
-<!-- 13 -->
+/* 13 */
 .cover-image {
     display: block;
     width: auto;
@@ -114,6 +113,21 @@
 }
 
 <!-- 14 -->
+/* 300px Mobile Screen */
+@media screen and (max-width: 300px) {
+    .cover-photo {
+        width: 280px;
+        max-width: 280px;
+        box-sizing: border-box;
+        margin: 0 auto;
+    }
+}
+
+
+
+   
+
+<!-- 15 -->
 
    .profile-picture {
     position: relative;
