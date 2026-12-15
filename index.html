@@ -1813,6 +1813,32 @@ which, instead of relying on conventional rote memorization or
   
 </div>
 
+
+<!-- Internal Pages Menu -->
+
+<button id="menuToggle" class="menu-toggle"
+        onclick="toggleMenu()" aria-expanded="false">
+    <span id="menuIcon" class="menu-icon">☰</span>
+    <span id="menuText">Menu</span>
+</button>
+
+<div id="menu-content" class="menu-content">
+
+    <a href="about.html">👤 About</a>
+    <a href="status-authority.html">🏛️ Status and Authority</a>
+    <a href="verification.html">✅ Verification</a>
+    <a href="communication.html">✉️ Communication</a>
+    <a href="privacy.html">🔒 Privacy Policy</a>
+    <a href="terms.html">📜 Terms & Conditions</a>
+    <a href="disclaimer.html">⚠️ Disclaimer</a>
+    <a href="financial.html">💰 Financial</a>
+    <a href="report-fraud.html">🚨 Report Fraud</a>
+    <a href="web-developer.html">💻 Web Developer</a>
+
+</div>
+
+
+ 
 <!-- 95 -->
 
 <p class="closing">
@@ -1822,34 +1848,6 @@ which, instead of relying on conventional rote memorization or
 <!-- 96 -->
         </div>
 
-
-
-
-<!-- Internal Pages Menu -->
-
-<button class="menu-toggle" onclick="toggleMenu()">
-    <span class="menu-icon">☰</span>
-    <span>Menu</span>
-</button>
-
-<div id="menu-content" class="menu-content">
-
-<!-- Internal Pages Menu --><button class="menu-toggle" onclick="toggleMenu()">
-    <span class="menu-icon">☰</span>
-    <span>Menu</span>
-</button><div id="menu-content" class="menu-content"><a href="./">🏠 Home</a>
-<a href="about.html">👤 About</a>
-<a href="status-authority.html">🏛️ Status and Authority</a>
-<a href="verification.html">✅ Verification</a>
-<a href="communication.html">✉️ Communication</a>
-<a href="privacy.html">🔒 Privacy Policy</a>
-<a href="terms.html">📜 Terms & Conditions</a>
-<a href="disclaimer.html">⚠️ Disclaimer</a>
-<a href="financial.html">💰 Financial</a>
-<a href="report-fraud.html">🚨 Report Fraud</a>
-<a href="web-developer.html">💻 Web Developer</a>
-
-</div>
 
          
 
@@ -2201,10 +2199,24 @@ aria-label="Whatsapp">
 <!-- 124 -->
 
 <script>
+
 function toggleMenu() {
-    document.getElementById("menu-content")
-        .classList.toggle("show");
+    const menu = document.getElementById("menu-content");
+    const icon = document.getElementById("menuIcon");
+    const text = document.getElementById("menuText");
+    const button = document.getElementById("menuToggle");
+
+    const isOpen = menu.classList.toggle("show");
+
+    icon.textContent = isOpen ? "✕" : "☰";
+    text.textContent = isOpen ? "Close" : "Menu";
+
+    button.setAttribute("aria-expanded", isOpen);
 }
+
+
+
+ 
 </script>
 
 
