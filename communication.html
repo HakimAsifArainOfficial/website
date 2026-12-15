@@ -75,10 +75,45 @@
       text-align: center;
       font-size: 13px;
     }
+
+/* Home and Back Navigation Buttons */
+.page-navigation {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+.page-navigation a {
+    display: inline-block;
+    background: #0F5132;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.page-navigation a:hover {
+    background: #0A3622;
+}
+
+    
   </style>
 </head>
 
 <body>
+
+
+<div class="page-navigation">
+    <a href="index.html">🏠 Home</a>
+    <a href="javascript:history.back()">⬅ Back</a>
+</div>
+
+  
 
   <div class="container">
 
